@@ -1,0 +1,15 @@
+Slow fib(10) = 55 | calls: 177
+Slow fib(15) = 610 | calls: 1973
+Slow fib(20) = 6765 | calls: 21891
+Cached fib(10) = 55 | new entries: 11 | total: 11
+Cached fib(10) = 55 | new entries: 0 | total: 11
+Cached fib(5) = 5 | new entries: 0 | total: 11
+Cached fib(30) = 832040 | new entries: 20 | total: 31
+Cached fib(50) = 12586269025 | new entries: 20 | total: 51
+Alias  fib(50) = 12586269025 | new entries: 0 | total: 51
+Alias  fib(51) = 20365011074 | new entries: 1 | total: 52
+Cached fib(51) = 20365011074 | new entries: 0 | total: 52
+Error (read): Unknown property: missing
+Error (write): Unknown property: missing
+Error (method): Unknown method: missing on Math
+Error (constructor): Wrong number of initial values for Math: expected 3, got 2
